@@ -78,7 +78,7 @@ const T = {
         `양쪽 서명이 있는 인수인계는 ${NF.format(r.stats.signed)}/${NF.format(r.stats.events)}건이고, 외부 반출 ${NF.format(r.stats.external)}건, 손상 상태 ${NF.format(r.stats.damaged)}건, 미종결 ${NF.format(r.stats.open)}건입니다.`,
         `지적은 모두 ${NF.format(r.findings.length)}가지(높음 ${NF.format(r.stats.highCount)}·보통 ${NF.format(r.stats.medCount)}·낮음 ${NF.format(r.stats.lowCount)})입니다. 기록물별 평균 ${d1(r.stats.rawScore)}점에서 높은 지적이 있는 기록물 ${NF.format(r.stats.highRecords)}건의 비율만큼 ${d1(r.stats.penalty)}점을 빼 최종 ${r.score.toFixed(1)} ${r.grade}입니다.`,
         r.stats.worst ? `가장 낮은 기록물은 ${r.stats.worst.id} “${r.stats.worst.title}” ${d1(r.stats.worst.score)}점이고, 가장 많이 잃은 신호는 ${lost.slice(0, 3).map((x) => `${AXES.find((s) => s.key === x.k).ko} ${d1(x.lost)}점`).join(" · ") || "없음"}입니다.` : "",
-        "이 도구는 대장에 적힌 값만 봅니다. 서명의 진위, 실제 보관 장소, 봉인 상태, 인수인계서 원본은 확인하지 못합니다. 기준은 「공공기록물 관리에 관한 법률」 제18조·제19조와 같은 법 시행령 제32조, 국가기록원의 인수인계 지침입니다.",
+        "이 도구는 대장에 적힌 값만 봅니다. 서명의 진위, 실제 보관 장소, 봉인 상태, 인수인계서 원본은 확인하지 못합니다. 기준은 「공공기록물 관리에 관한 법률」 제19조와 같은 법 시행령 제32조·제35조, 국가기록원의 인수인계 실무 지침입니다.",
       ].filter(Boolean);
     },
     savedMd: "Markdown을 저장했습니다.",
@@ -150,7 +150,7 @@ const T = {
         `${NF.format(r.stats.signed)} of ${NF.format(r.stats.events)} handovers carry both signatures; ${NF.format(r.stats.external)} are external moves, ${NF.format(r.stats.damaged)} are damaged, and ${NF.format(r.stats.open)} are open.`,
         `${NF.format(r.findings.length)} kinds of finding were raised (${NF.format(r.stats.highCount)} high, ${NF.format(r.stats.medCount)} medium, ${NF.format(r.stats.lowCount)} low). From the record average of ${d1(r.stats.rawScore)}, ${d1(r.stats.penalty)} points were deducted for the share of records with a high finding, leaving ${r.score.toFixed(1)} ${r.grade}.`,
         r.stats.worst ? `The lowest record is ${r.stats.worst.id} “${r.stats.worst.title}” at ${d1(r.stats.worst.score)}; the signals that lost the most are ${lost.slice(0, 3).map((x) => `${AXES.find((s) => s.key === x.k).en} ${d1(x.lost)} pts`).join(" · ") || "none"}.` : "",
-        "This tool sees only the values written in the ledger. It cannot verify a signature, the actual storage place, the seal, or the signed original. The rules follow Articles 18 and 19 of the Public Records Management Act, Article 32 of its Enforcement Decree and the National Archives' handover guidance.",
+        "This tool sees only the values written in the ledger. It cannot verify a signature, the actual storage place, the seal, or the signed original. The rules follow Article 19 of the Public Records Management Act, Articles 32 and 35 of its Enforcement Decree and the National Archives' handover guidance.",
       ].filter(Boolean);
     },
     savedMd: "Markdown saved.",
