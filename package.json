@@ -1,0 +1,13 @@
+{
+  "name": "custody",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Custody — 기록물 이관·인수인계 대장의 연번·일시·당사자 연속·서명·보관 장소·상태·봉인·종결을 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/custody.test.js",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  }
+}

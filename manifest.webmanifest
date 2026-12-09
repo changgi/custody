@@ -1,0 +1,22 @@
+{
+  "name": "custody",
+  "short_name": "Custody",
+  "description": "기록물 인수인계 대장의 연속성과 책임 공백을 판정합니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#22304d",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
