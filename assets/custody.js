@@ -327,7 +327,7 @@ export function analyze(text, opts = {}) {
     penalty,
     signed: signedEvents,
     external: rows.filter((r) => EXTERNAL.test(r.place || "") || EXTERNAL.test(r.note || "")).length,
-    damaged: rows.filter((r) => conditionRank(r.condition) >= 2).length,
+    damaged: rows.filter((r) => { const k = conditionRank(r.condition); return k === 1 || k === 2; }).length,
     open: openCount,
     highCount: findings.filter((f) => f.severity === "high").length,
     medCount: findings.filter((f) => f.severity === "med").length,
